@@ -847,7 +847,7 @@ class _MyHomePageState extends State<MyHomePage> with WidgetsBindingObserver {
                             ),
                             SizedBox(height: 8.0),
                             Text(
-                              'Notification Status: ${_isNotifying ? 'Enabled' : 'Disabled'}'
+                              'Notification Status: ${_isNotifying ? 'Enabled' : 'Disabled'}',
                               style: TextStyle(
                                 color: _isNotifying ? Colors.green : Colors.red,
                                 fontWeight: FontWeight.bold,
@@ -891,7 +891,7 @@ class _MyHomePageState extends State<MyHomePage> with WidgetsBindingObserver {
                             mainAxisAlignment: MainAxisAlignment.spaceBetween,
                             children: [
                               Text(
-                                'Received Text:'
+                                'Received Text:',
                                 style: Theme.of(context).textTheme.titleMedium,
                               ),
                               ElevatedButton(
@@ -946,7 +946,7 @@ class _MyHomePageState extends State<MyHomePage> with WidgetsBindingObserver {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                            'Error Log:'
+                            'Error Log:',
                             style: Theme.of(context).textTheme.titleMedium?.copyWith(color: Colors.white),
                           ),
                           SizedBox(height: 8.0),
@@ -1030,7 +1030,7 @@ class _MyHomePageState extends State<MyHomePage> with WidgetsBindingObserver {
                     
                     // 设备列表标题
                     Text(
-                      'Discovered Devices (${_scanResults.length})'
+                      'Discovered Devices (${_scanResults.length})',
                       style: Theme.of(context).textTheme.titleMedium,
                     ),
                     SizedBox(height: 8.0),
